@@ -1343,8 +1343,29 @@ header { display: none; }
   }
 }
 
+
+/* Renovación visual Torenza */
+:root{--red:#8c1938;--red-dark:#621027;--yellow:#f4d39b;--cream:#faf6ef;--cream2:#fffdf8;--line:#e8d9d2}
+header{display:block;height:76px;background:rgba(32,13,19,.78);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid #ffffff24;box-shadow:none}
+.brand-mark{width:46px;height:46px;border:1px solid #e5a5b8;background:#ffffff12;border-radius:50%;transform:none;text-shadow:none;font-size:25px}.brand small{color:#f5c4cf}.order-top{background:#8c1938;color:white}
+.torenza-hero{min-height: min(720px,85svh);background:#211418;display:flex;align-items:center;isolation:isolate}.torenza-hero::before,.torenza-hero::after{display:none}.torenza-photo{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(90deg,#180b10ed 0%,#180b10a0 38%,transparent 80%),url('images/hero-torenza-nuevo.jpg'),url('images/plato-pizza-hawaiana.jpg');background-size:cover;background-position:center,center 58%,center}.torenza-copy{padding:64px 0;position:relative}.torenza-copy h1{font-size:clamp(48px,7vw,90px);letter-spacing:-.045em;line-height:1.02}.torenza-copy h1 span{color:#f3a9ba}.torenza-copy p{max-width:390px;font-size:18px;margin:0 0 24px;color:#fff4f0}.torenza-copy .eyebrow{color:#f4c4cd}.torenza-copy .btn{background:#8c1938;color:white;border-radius:13px}.torenza-copy .btn-outline{background:#ffffff15;backdrop-filter:blur(12px)}
+#menu>.section-title:first-child{display:block}.featured.category-images{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.category-image,.menu-tabs a{display:inline-flex;align-items:center;justify-content:center;gap:7px;width:auto;max-width:none;flex:0 0 auto;padding:12px 17px;border:1px solid #8c193855;border-radius:99px;color:#68162b;background:#ffffff80;backdrop-filter:blur(12px);font-size:14px;font-weight:800;white-space:nowrap}.category-image:hover,.menu-tabs a:hover{background:#8c1938;color:white}
+.menu-full{background:#faf6ef}.producto{border:1px solid #e9d9d4;box-shadow:0 4px 18px #4713230c}.promo,.about-strip{background:#68162b}.btn-agregar,.cart-button{background:#8c1938;color:white}.cart-button{border-radius:14px}.ver-cat{background:#8c1938}
+@property --torenza-angle{syntax:'<angle>';initial-value:0deg;inherits:false}
+@keyframes torenza-spin{to{--torenza-angle:360deg}}
+.btn,.order-top,.btn-agregar,.category-image,.menu-tabs a,.cart-button,.send-order{position:relative;isolation:isolate;border:1px solid transparent}
+.cart-button{position:fixed}
+.btn::after,.order-top::after,.btn-agregar::after,.category-image::after,.menu-tabs a::after,.cart-button::after,.send-order::after{content:'';position:absolute;inset:-1px;padding:2px;border-radius:inherit;background:conic-gradient(from var(--torenza-angle),#9c3452,#e7acbb,#f6d29b,#9c3452,#9c3452);mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;pointer-events:none;animation:torenza-spin 4s linear infinite}
+@media(max-width:680px){header{height:66px}.links{top:66px;background:#29131eee;backdrop-filter:blur(20px)}.order-top{display:none}.torenza-hero{min-height:calc(88svh - 66px);align-items:flex-start}.torenza-photo{background-image:linear-gradient(180deg,#180b10d9 0%,#180b1070 37%,transparent 73%),url('images/hero-torenza-nuevo.jpg'),url('images/plato-pizza-hawaiana.jpg');background-position:center,center,center}.torenza-copy{padding:36px 6px 190px}.torenza-copy h1{font-size:clamp(42px,11vw,64px)}.torenza-copy p{font-size:16px;max-width:300px}.hero-actions{gap:10px}.torenza-copy .btn{padding:11px 16px}.featured.category-images,#menu .featured.category-images{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:10px 3px 14px;gap:10px}.category-image{flex:0 0 auto;width:auto;max-width:none}.menu-group{scroll-margin-top:78px}html{scroll-padding-top:76px}}
+@media(prefers-reduced-motion:reduce){.btn::after,.order-top::after,.btn-agregar::after,.category-image::after,.menu-tabs a::after,.cart-button::after,.send-order::after{animation:none}}
+
+
+/* Tipografía exclusiva del titular */
+.torenza-copy h1{font-family:Fraunces,Georgia,serif;font-weight:800;text-transform:none;letter-spacing:-.055em;line-height:1.04;text-shadow:0 3px 22px #16090e80}.torenza-copy h1 span{font-weight:600;font-style:italic;color:#f5c6ce}
+.torenza-copy .btn-outline{color:white}.torenza-copy .btn:hover{background:#a42b4d;color:white}.torenza-copy .btn-outline:hover{background:#ffffff30}.brand-mark{flex-shrink:0}
 </style>
-  </head>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,800;1,600&display=swap">
+</head>
   <body>
     <!-- ENCABEZADO Y NAVEGACIÓN -->
     <header>
@@ -1393,65 +1414,9 @@ header { display: none; }
            Los textos del hero forman parte de la imagen.
            Los enlaces superpuestos se editan debajo.
            ======================================== -->
-      <section class="hero hero-reference" id="inicio" aria-label="Pizzería Torenza: tu pasaporte al buen sabor">
-        <img src="images/hero-torenza.png" alt="Pizzería Torenza. Tu pasaporte al buen sabor. Pizzas, hamburguesas, salchipapas, perros y mucho más. Una hamburguesa y una pizza sobre una tabla de madera." fetchpriority="high">
-        <a class="hero-link" href="#inicio" style="left:29%;top:4%;width:4%;height:7%" aria-label="Inicio">
-          <span>
-            Inicio
-          </span>
-        </a>
-        <a class="hero-link" href="#menu" style="left:35%;top:4%;width:5%;height:7%" aria-label="Menú">
-          <span>
-            Menú
-          </span>
-        </a>
-        <a class="hero-link" href="#promos" style="left:41%;top:4%;width:6%;height:7%" aria-label="Promos">
-          <span>
-            Promos
-          </span>
-        </a>
-        <a class="hero-link" href="#nosotros" style="left:48%;top:4%;width:7%;height:7%" aria-label="Nosotros">
-          <span>
-            Nosotros
-          </span>
-        </a>
-        <a class="hero-link" href="#ubicacion" style="left:57%;top:4%;width:7%;height:7%" aria-label="Ubicación">
-          <span>
-            Ubicación
-          </span>
-        </a>
-        <a class="hero-link" href="#menu" style="left:79%;top:3%;width:15%;height:8%" aria-label="Pedir ahora">
-          <span>
-            Pedir ahora
-          </span>
-        </a>
-        <a class="hero-link" href="#menu" style="left:7%;top:58%;width:18%;height:9%" aria-label="Ver menú">
-          <span>
-            Ver menú
-          </span>
-        </a>
-        <a class="hero-link" href="#menu" style="left:26%;top:58%;width:15%;height:9%" aria-label="Pedir ahora">
-          <span>
-            Pedir ahora
-          </span>
-        </a>
-      </section>
-      <!-- PORTADA EXCLUSIVA DE CELULAR: textos editables y misma fotografía -->
-      <section class="mobile-hero" aria-label="Pizzería Torenza">
-        <nav class="mobile-hero-nav" aria-label="Navegación de celular">
-          <a class="mobile-hero-brand" href="#pagina-inicio"><small>PIZZERÍA</small>TORENZA</a>
-          <a href="#pizzas">Pedir ahora</a>
-        </nav>
-        <div class="mobile-hero-copy">
-          <h1>TU PASAPORTE <span>AL BUEN SABOR</span></h1>
-          <p>Pizzas, hamburguesas, salchipapas, perros y mucho más.</p>
-          <div class="mobile-hero-actions">
-            <a href="#menu">Ver menú</a>
-            <a href="#pizzas">Pedir ahora</a>
-          </div>
-        </div>
-        <div class="mobile-hero-food" role="img" aria-label="Hamburguesa y pizza de Pizzería Torenza"></div>
-      </section>
+      <section class="hero torenza-hero" id="inicio" aria-label="Pizzería Torenza">
+<div class="torenza-photo" role="img" aria-label="Fotografía gastronómica de portada"></div>
+<div class="wrap torenza-copy"><div class="eyebrow">PIZZERÍA TORENZA</div><h1>El sabor que<br><span>nos reúne.</span></h1><p>Pizzas, hamburguesas y mucho más. Siempre hay un buen motivo para compartir.</p><div class="hero-actions"><a class="btn" href="#menu">Ver menú ↓</a><a class="btn btn-outline" href="https://wa.me/573163720432" target="_blank" rel="noopener">Contáctanos</a></div></div></section>
       <!-- CATEGORÍAS, COMBO Y BENEFICIOS -->
       <section class="wrap" id="menu">
         <div class="section-title">
@@ -1471,49 +1436,27 @@ header { display: none; }
         </div>
         <div class="featured category-images" aria-label="Once categorías del menú">
           <!-- PIZZAS -->
-          <a class="category-image" href="#pizzas" aria-label="Ver Pizzas">
-            <img src="images/categoria-pizzas.png" alt="Pizzas" loading="lazy" width="256" height="256">
-          </a>
+          <a class="category-image" href="#pizzas"><span aria-hidden="true">🍕</span> Pizzas</a>
           <!-- LASAÑAS -->
-          <a class="category-image" href="#lasanas" aria-label="Ver Lasañas">
-            <img src="images/categoria-lasana.png" alt="Lasañas" loading="lazy" width="256" height="256">
-          </a>
+          <a class="category-image" href="#lasanas"><span aria-hidden="true">🍝</span> Lasañas</a>
           <!-- SALCHIPAPAS -->
-          <a class="category-image" href="#salchipapas" aria-label="Ver Salchipapas">
-            <img src="images/categoria-salchipapas.png" alt="Salchipapas" loading="lazy" width="256" height="256">
-          </a>
+          <a class="category-image" href="#salchipapas"><span aria-hidden="true">🍟</span> Salchipapas</a>
           <!-- PERROS CALIENTES -->
-          <a class="category-image" href="#perros" aria-label="Ver Perros calientes">
-            <img src="images/categoria-perros-calientes.png" alt="Perros calientes" loading="lazy" width="256" height="256">
-          </a>
+          <a class="category-image" href="#perros"><span aria-hidden="true">🌭</span> Perros calientes</a>
           <!-- HAMBURGUESAS -->
-          <a class="category-image" href="#hamburguesas" aria-label="Ver Hamburguesas">
-            <img src="images/categoria-hamburguesas.png" alt="Hamburguesas" loading="lazy" width="256" height="256">
-          </a>
+          <a class="category-image" href="#hamburguesas"><span aria-hidden="true">🍔</span> Hamburguesas</a>
           <!-- PLATOS ESPECIALES -->
-          <a class="category-image" href="#especiales" aria-label="Ver Platos especiales">
-            <img src="images/categoria-especiales.png" alt="Platos especiales" loading="lazy" width="256" height="256">
-          </a>
+          <a class="category-image" href="#especiales"><span aria-hidden="true">🍽️</span> Platos especiales</a>
           <!-- ANTOJOS -->
-          <a class="category-image" href="#antojos" aria-label="Ver Antojos">
-            <img src="images/categoria-antojos.png" alt="Antojos" loading="lazy" width="256" height="256">
-          </a>
+          <a class="category-image" href="#antojos"><span aria-hidden="true">🥟</span> Antojos</a>
           <!-- PICADAS -->
-          <a class="category-image" href="#picadas" aria-label="Ver Picadas">
-            <img src="images/categoria-picadas.png" alt="Picadas" loading="lazy" width="256" height="256">
-          </a>
+          <a class="category-image" href="#picadas"><span aria-hidden="true">🥩</span> Picadas</a>
           <!-- ENSALADAS -->
-          <a class="category-image" href="#ensaladas" aria-label="Ver Ensaladas">
-            <img src="images/categoria-ensaladas.png" alt="Ensaladas" loading="lazy" width="256" height="256">
-          </a>
+          <a class="category-image" href="#ensaladas"><span aria-hidden="true">🥗</span> Ensaladas</a>
           <!-- MAZORCADAS -->
-          <a class="category-image" href="#mazorcadas" aria-label="Ver Mazorcadas">
-            <img src="images/categoria-mazorcadas.png" alt="Mazorcadas" loading="lazy" width="256" height="256">
-          </a>
+          <a class="category-image" href="#mazorcadas"><span aria-hidden="true">🌽</span> Mazorcadas</a>
           <!-- BEBIDAS -->
-          <a class="category-image" href="#bebidas" aria-label="Ver Bebidas">
-            <img src="images/categoria-bebidas.png" alt="Bebidas" loading="lazy" width="256" height="256">
-          </a>
+          <a class="category-image" href="#bebidas"><span aria-hidden="true">🥤</span> Bebidas</a>
         </div>
         <div class="promo" id="promos">
           <div class="promo-copy">
@@ -1529,7 +1472,7 @@ header { display: none; }
             <p>
               Arma tu plan favorito en Torenza
             </p>
-            <a class="btn" href="#antojitos">
+            <a class="btn" href="#antojos">
               Ver promos
             </a>
           </div>
@@ -1617,48 +1560,37 @@ header { display: none; }
             </p>
           </div>
           <nav class="menu-tabs" aria-label="Categorías de la carta">
-            <a href="#pizzas">
-              Pizzas
+            <a href="#pizzas">🍕 Pizzas
             </a>
-            <a href="#lasanas">
-              Lasañas
+            <a href="#lasanas">🍝 Lasañas
             </a>
-            <a href="#salchipapas">
-              Salchipapas
+            <a href="#salchipapas">🍟 Salchipapas
             </a>
-            <a href="#perros">
-              Perros calientes
+            <a href="#perros">🌭 Perros calientes
             </a>
-            <a href="#hamburguesas">
-              Hamburguesas
+            <a href="#hamburguesas">🍔 Hamburguesas
             </a>
-            <a href="#especiales">
-              Platos especiales
+            <a href="#especiales">🍽️ Platos especiales
             </a>
-            <a href="#antojos">
-              Antojos
+            <a href="#antojos">🥟 Antojos
             </a>
-            <a href="#picadas">
-              Picadas
+            <a href="#picadas">🥩 Picadas
             </a>
-            <a href="#ensaladas">
-              Ensaladas
+            <a href="#ensaladas">🥗 Ensaladas
             </a>
-            <a href="#mazorcadas">
-              Mazorcadas
+            <a href="#mazorcadas">🌽 Mazorcadas
             </a>
-            <a href="#bebidas">
-              Bebidas
+            <a href="#bebidas">🥤 Bebidas
             </a>
-            <a href="#cocteles">Cócteles</a>
-            <a href="#fresas-con-crema">Fresas con crema</a>
-            <a href="#maracumangos">Maracumangos</a>
-            <a href="#ensaladas-fresura">Ensaladas Fresura.G</a>
-            <a href="#merengones-y-brownies">Merengones y brownies</a>
-            <a href="#otros-postres">Más postres</a>
-            <a href="#helados">Helados</a>
-            <a href="#obleas">Obleas</a>
-            <a href="#jugos-fresura">Jugos Fresura.G</a>
+            <a href="#cocteles">🍹 Cócteles</a>
+            <a href="#fresas-con-crema">🍓 Fresas con crema</a>
+            <a href="#maracumangos">🥭 Maracumangos</a>
+            <a href="#ensaladas-fresura">🍓 Ensaladas Fresura.G</a>
+            <a href="#merengones-y-brownies">🍫 Merengones y brownies</a>
+            <a href="#otros-postres">🍰 Más postres</a>
+            <a href="#helados">🍨 Helados</a>
+            <a href="#obleas">🧇 Obleas</a>
+            <a href="#jugos-fresura">🧃 Jugos Fresura.G</a>
           </nav>
           <!-- CATEGORÍA: PIZZAS -->
           <section class="menu-group" id="pizzas">
